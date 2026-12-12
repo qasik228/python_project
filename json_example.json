@@ -1,0 +1,10 @@
+{
+  "name": "Ivan",
+  "age": 30,
+  "is_student": false,
+  "courses": ["Python", "API", "node.js"],
+  "location": {
+    "city": "Krasnoyarsk",
+    "region": "Krasnoyarsk Krai"
+  }
+}
